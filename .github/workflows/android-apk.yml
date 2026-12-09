@@ -14,8 +14,6 @@ jobs:
     timeout-minutes: 60
     env:
       GODOT_VERSION: 4.7.2
-      ANDROID_HOME: ${{ env.ANDROID_HOME }}
-      ANDROID_SDK_ROOT: ${{ env.ANDROID_HOME }}
     steps:
       - name: Check out experimental branch
         uses: actions/checkout@v4
